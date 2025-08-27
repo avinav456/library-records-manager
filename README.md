@@ -33,7 +33,7 @@ It demonstrates object-oriented design, operator overloading/streaming, input va
 ## 📂 Project Structure
 
 ```
-ops244/
+library-records-manager/
 ├── Book.cpp / Book.h
 ├── Date.cpp / Date.h
 ├── Lib.h
@@ -122,13 +122,6 @@ Tip: Keep a clean copy of your original data in case you want to **reset state**
 
 ---
 
-## 🧪 Sample Outputs
-
-- `correct_output.txt`: example of an expected run
-- `student_output.txt`: captured output for comparison
-- `diff.txt` / `errors.txt`: diagnostics when comparing outputs
-
----
 
 ## 🚀 Future Improvements
 
@@ -143,7 +136,6 @@ Tip: Keep a clean copy of your original data in case you want to **reset state**
 ## 🧑‍💻 Author
 
 Developed by **Avinav**.  
-This repository is prepared for public portfolio display (no institutional references).
 
 ---
 
